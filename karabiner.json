@@ -78,7 +78,7 @@
             ]
           },
           {
-            "description": "Hyper + 3 → Open DeepSeek Chat",
+            "description": "Hyper + 3 → Open Claude",
             "manipulators": [
               {
                 "from": {
@@ -94,7 +94,7 @@
                 },
                 "to": [
                   {
-                    "shell_command": "open https://chat.deepseek.com"
+                    "shell_command": "open https://claude.ai/new"
                   }
                 ],
                 "type": "basic"
@@ -102,7 +102,7 @@
             ]
           },
           {
-            "description": "Hyper + 4 → Open Claude",
+            "description": "Hyper + 4 → Open DeepSeek Chat",
             "manipulators": [
               {
                 "from": {
@@ -118,7 +118,7 @@
                 },
                 "to": [
                   {
-                    "shell_command": "open https://claude.ai/new"
+                    "shell_command": "open https://chat.deepseek.com"
                   }
                 ],
                 "type": "basic"
